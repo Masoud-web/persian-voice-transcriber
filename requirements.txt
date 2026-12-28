@@ -1,0 +1,4 @@
+splitvoice
+faster-whisper
+python-docx
+streamlit
